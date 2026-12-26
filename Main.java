@@ -1,3 +1,4 @@
+import java.util.*;
 abstract class User {
     private String id;
     private String name;
@@ -23,23 +24,28 @@ abstract class User {
         return email;
     }
 
-    public boolean checkPassword(String inputPassword) {
-        if(password != null && this.password.equals(inputPassword)){
- 
-           System.out.print("Password Right\n");
-           return true;
-
-     
+  public void checkPassword(String inputPassword) {
+        if (this.password != null && this.password.equals(inputPassword)) {
+            System.out.println("Password Right");
+        } else {
+            System.out.println("Password Wrong");
         }
     }
 
     public abstract void displayDashboard();
 }
 
+public class Main {
+    public static void main(String[] args) {
+     
+      System.out.println("\n1. Registration  2. Login  3. Exit");
+      System.out.print("Choice: ");
+      Scanner sc = new Scanner(System.in);
+      int choice = sc.nextInt();
 
 
-public class Main(){
-    public static void main(String [] args){
+
+       
 
     }
 }
