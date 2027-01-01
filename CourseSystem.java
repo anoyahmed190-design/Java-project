@@ -9,19 +9,18 @@ public class CourseRegistration {
         this.id = id;
         this.name = name;
         this.count = 0;
-    }
+ }
     public void registerStudent(String email, String password) {
         this.email = email;
         this.password = password;
-
-        System.out.println("Student Registration Successful!");
-    }
+System.out.println("Student Registration Successful!");
+}
     public void registerCourse(String course) {
         for (int i = 0; i < this.count; i++) {
             if (this.courses[i].equals(course)) {
-                System.out.println("Already Registered!");
+            System.out.println("Already Registered!");
                 return;
-            }
+        }
         }
         if (this.count < 10) {
             this.courses[this.count] = course;
@@ -40,8 +39,8 @@ public class CourseRegistration {
                 this.count--;
                 System.out.println("Course Dropped Successfully!");
                 return;
-            }
+  }
         }
         System.out.println("Course Not Found!");
-    }
+}
 }
