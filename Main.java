@@ -2,7 +2,7 @@ import java.util.*;
 public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        Map<String, Student> registeredUsers = new HashMap<>();
+      
 
         while (true) {
             System.out.println("\n1. Registration  2. Login  3. Exit");
