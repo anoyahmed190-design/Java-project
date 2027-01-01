@@ -16,8 +16,16 @@ public abstract class User {
     public String getEmail() { return email; }
     public String getPassword() { return password; }
 
+    public void setName(String name) { this.name = name; }
+    public void setEmail(String email) { this.email = email; }
+    public void setPassword(String password) { this.password = password; }
+
+    public boolean isValidPassword(String inputPassword) {
+        return this.password != null && this.password.equals(inputPassword);
+    }
+
     public void checkPassword(String inputPassword) {
-        if (this.password != null && this.password.equals(inputPassword)) {
+        if (isValidPassword(inputPassword)) {
             System.out.println("Password Right");
         } else {
             System.out.println("Password Wrong");
