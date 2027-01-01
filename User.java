@@ -4,11 +4,11 @@ public abstract class User {
     private String userEmail;
     private String userPassword;
 
-    public User(String id, String name, String email, String password) {
-        this.userId = id;
-        this.userName = name;
-        this.userEmail = email;
-        this.userPassword = password;
+    public User(String userId, String userName, String userEmail, String userPassword) {
+        this.userId = userId;
+        this.userName = userName;
+        this.userEmail = userEmail;
+        this.userPassword = userPassword;
     }
 
     public String getUserId() { return userId; }
