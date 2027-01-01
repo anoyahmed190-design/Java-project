@@ -1,7 +1,6 @@
 
 public class ResultCalculator{
     
-    // Calculator Toatal redits
 
    public int calculateTotalCredits(int[] credits)
 {
@@ -15,4 +14,18 @@ public class ResultCalculator{
         return total;
 
     }
+}
+
+
+public void checkCreditLimit(int totalCredits) {
+
+    int creditLimit =18;
+
+    if(totalCredits <= creditLimit){
+        System.out.println("Credit limit : ok");
+    }
+    else{
+        System.out.println("credit limit: Exceeded");
+    }
+
 }
