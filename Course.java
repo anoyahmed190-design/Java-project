@@ -6,27 +6,30 @@ public class Course {
     private int availableSeats;
 
     public Course(String courseId, String courseName, double credit, int totalSeats) {
-        this.courseId = courseId;
-        this.courseName = courseName;
-        this.credit = credit;
-        this.totalSeats = totalSeats;
-        this.availableSeats = totalSeats;
+        this.courseId=courseId;
+        this.courseName=courseName;
+        this.credit=credit;
+        this.totalSeats=totalSeats;
+        this.availableSeats=totalSeats;
     }
 
-    public boolean checkSeats() {
+    public boolean checkSeats(){
         return availableSeats > 0;
     }
 
-    public boolean bookSeat() {
-        if (availableSeats > 0) {
+    public boolean bookSeat(){
+        if (availableSeats > 0){
             availableSeats--;
             return true;
-        }
+    
+       }
         return false;
     }
 
-    public String getCourseId() {
+    
+    public String getCourseId(){
         return courseId;
+    
     }
 
     public String getCourseName() {
